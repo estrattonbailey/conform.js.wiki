@@ -1,7 +1,7 @@
 # Examples
 
 ## Shopify Newsletter
-This example assumes default Shopify `customer` form markup, but also works with a basic Mailchimp form, if enabled by the theme. Example markup can be found here.
+This example assumes default Shopify `customer` form markup, but also works with a basic Mailchimp form, if enabled by the theme. Example markup can be found [here](https://gist.github.com/estrattonbailey/020cccd44095c7969fb8be65575f226a).
 
 ```javascript
 import conform from 'conform.js'
